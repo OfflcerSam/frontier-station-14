@@ -4,7 +4,7 @@ meta:
   engineVersion: 267.3.0
   forkId: ""
   forkVersion: ""
-  time: 11/28/2026 20:36:17
+  time: 11/28/2026 20:49:03
   entityCount: 497
 maps: []
 grids:
@@ -186,19 +186,14 @@ entities:
             color: '#1F6626FF'
             id: BrickLineOverlayN
           decals:
-            538: 8,-3
-            539: -2,-3
             603: 1,-2
             604: 2,-2
             605: 5,-2
             606: 4,-2
-        - node:
-            zIndex: 6
-            color: '#F1B223FF'
-            id: BrickLineOverlayN
-          decals:
-            534: -3,-3
-            867: 9,-3
+            939: -3,-3
+            940: -2,-3
+            941: 8,-3
+            942: 9,-3
         - node:
             zIndex: 5
             color: '#1F6626FF'
@@ -214,26 +209,21 @@ entities:
             color: '#1F6626FF'
             id: BrickLineOverlayS
           decals:
-            540: -3,-4
-            541: 9,-4
             788: 1,-4
             789: 2,-4
             790: 4,-4
             791: 5,-4
             792: 6,-4
+            935: -2,-4
+            936: -3,-4
+            937: 8,-4
+            938: 9,-4
         - node:
             zIndex: 5
             color: '#F1B223FF'
             id: BrickLineOverlayS
           decals:
             834: 6,-8
-        - node:
-            zIndex: 6
-            color: '#F1B223FF'
-            id: BrickLineOverlayS
-          decals:
-            535: -2,-4
-            536: 8,-4
         - node:
             zIndex: 5
             color: '#1F6626FF'
@@ -275,6 +265,34 @@ entities:
             616: 8,-2
             617: -2,-2
         - node:
+            zIndex: 7
+            color: '#FFFFFFFF'
+            id: BrickTileDarkInnerNe
+          decals:
+            943: -2,-3
+            944: 9,-3
+        - node:
+            zIndex: 7
+            color: '#FFFFFFFF'
+            id: BrickTileDarkInnerNw
+          decals:
+            945: -3,-3
+            946: 8,-3
+        - node:
+            zIndex: 7
+            color: '#FFFFFFFF'
+            id: BrickTileDarkInnerSe
+          decals:
+            947: 9,-4
+            948: -2,-4
+        - node:
+            zIndex: 7
+            color: '#FFFFFFFF'
+            id: BrickTileDarkInnerSw
+          decals:
+            949: -3,-4
+            950: 8,-4
+        - node:
             zIndex: 4
             color: '#FFFFFFFF'
             id: BrickTileDarkLineE
@@ -297,25 +315,21 @@ entities:
             color: '#FFFFFFFF'
             id: BrickTileDarkLineN
           decals:
-            458: -3,-3
-            459: -2,-3
-            462: 8,-3
             778: 5,-6
             779: 6,-6
             780: 7,-6
             820: 4,-6
             857: -1,-11
             858: 0,-11
-            866: 9,-3
+            931: -3,-3
+            932: -2,-3
+            933: 8,-3
+            934: 9,-3
         - node:
             zIndex: 5
             color: '#FFFFFFFF'
             id: BrickTileDarkLineS
           decals:
-            460: -3,-4
-            461: -2,-4
-            464: 8,-4
-            465: 9,-4
             772: 6,-8
             773: 5,-8
             774: 4,-8
@@ -323,6 +337,10 @@ entities:
             923: 0,-5
             925: 3,-5
             926: 0,-5
+            927: 8,-4
+            928: 9,-4
+            929: -2,-4
+            930: -3,-4
         - node:
             zIndex: 4
             color: '#FFFFFFFF'
@@ -470,6 +488,13 @@ entities:
             798: 6,-3
             840: 3,-2
         - node:
+            zIndex: 8
+            color: '#F1B223FF'
+            id: MiniTileInnerOverlayNE
+          decals:
+            957: -2,-3
+            958: 9,-3
+        - node:
             zIndex: 5
             color: '#F1B223FF'
             id: MiniTileInnerOverlayNW
@@ -482,6 +507,13 @@ entities:
           decals:
             797: 0,-3
             839: 3,-2
+        - node:
+            zIndex: 8
+            color: '#F1B223FF'
+            id: MiniTileInnerOverlayNW
+          decals:
+            955: -3,-3
+            956: 8,-3
         - node:
             zIndex: 5
             color: '#1F6626FF'
@@ -509,6 +541,13 @@ entities:
           decals:
             838: 6,-4
         - node:
+            zIndex: 8
+            color: '#F1B223FF'
+            id: MiniTileInnerOverlaySE
+          decals:
+            953: -2,-4
+            954: 9,-4
+        - node:
             zIndex: 5
             color: '#1F6626FF'
             id: MiniTileInnerOverlaySW
@@ -522,6 +561,13 @@ entities:
             794: 3,-4
             795: 0,-4
             849: 3,0
+        - node:
+            zIndex: 8
+            color: '#F1B223FF'
+            id: MiniTileInnerOverlaySW
+          decals:
+            951: -3,-4
+            952: 8,-4
         - node:
             color: '#FFFFFFFF'
             id: MiniTileSteelInnerSe
@@ -794,12 +840,6 @@ entities:
       parent: 1
 - proto: AirlockCentralCommandLocked
   entities:
-  - uid: 37
-    components:
-    - type: Transform
-      rot: 1.5707963267948966 rad
-      pos: 5.5,-9.5
-      parent: 1
   - uid: 45
     components:
     - type: Transform
@@ -3699,12 +3739,6 @@ entities:
     - type: Transform
       pos: -1.5,-11.5
       parent: 1
-  - uid: 13
-    components:
-    - type: Transform
-      rot: 1.5707963267948966 rad
-      pos: 8.5,-4.5
-      parent: 1
   - uid: 16
     components:
     - type: Transform
@@ -3758,18 +3792,6 @@ entities:
       rot: 1.5707963267948966 rad
       pos: -1.5,-7.5
       parent: 1
-  - uid: 30
-    components:
-    - type: Transform
-      rot: 1.5707963267948966 rad
-      pos: 1.5,-9.5
-      parent: 1
-  - uid: 31
-    components:
-    - type: Transform
-      rot: 1.5707963267948966 rad
-      pos: 1.5,-8.5
-      parent: 1
   - uid: 39
     components:
     - type: Transform
@@ -3782,28 +3804,11 @@ entities:
       rot: 1.5707963267948966 rad
       pos: 9.5,-5.5
       parent: 1
-  - uid: 41
-    components:
-    - type: Transform
-      pos: -0.5,-4.5
-      parent: 1
   - uid: 42
     components:
     - type: Transform
       rot: -1.5707963267948966 rad
       pos: -0.5,-0.5
-      parent: 1
-  - uid: 48
-    components:
-    - type: Transform
-      rot: 1.5707963267948966 rad
-      pos: 2.5,-0.5
-      parent: 1
-  - uid: 49
-    components:
-    - type: Transform
-      rot: 1.5707963267948966 rad
-      pos: 4.5,-0.5
       parent: 1
   - uid: 53
     components:
@@ -3847,12 +3852,6 @@ entities:
       rot: 3.141592653589793 rad
       pos: 5.5,-11.5
       parent: 1
-  - uid: 68
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 4.5,-8.5
-      parent: 1
   - uid: 70
     components:
     - type: Transform
@@ -3865,12 +3864,6 @@ entities:
       rot: 3.141592653589793 rad
       pos: 8.5,-11.5
       parent: 1
-  - uid: 92
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 5.5,-4.5
-      parent: 1
   - uid: 96
     components:
     - type: Transform
@@ -3881,34 +3874,17 @@ entities:
     - type: Transform
       pos: 7.5,-11.5
       parent: 1
-  - uid: 104
-    components:
-    - type: Transform
-      rot: 3.141592653589793 rad
-      pos: 5.5,-8.5
-      parent: 1
   - uid: 108
     components:
     - type: Transform
       rot: 3.141592653589793 rad
       pos: 2.5,-11.5
       parent: 1
-  - uid: 118
-    components:
-    - type: Transform
-      rot: 1.5707963267948966 rad
-      pos: 7.5,-1.5
-      parent: 1
   - uid: 129
     components:
     - type: Transform
       rot: 3.141592653589793 rad
       pos: 9.5,-6.5
-      parent: 1
-  - uid: 131
-    components:
-    - type: Transform
-      pos: -0.5,-1.5
       parent: 1
   - uid: 137
     components:
@@ -3933,26 +3909,10 @@ entities:
     - type: Transform
       pos: -1.5,-10.5
       parent: 1
-  - uid: 147
-    components:
-    - type: Transform
-      rot: -1.5707963267948966 rad
-      pos: 5.5,-10.5
-      parent: 1
   - uid: 150
     components:
     - type: Transform
       pos: -2.5,-4.5
-      parent: 1
-  - uid: 152
-    components:
-    - type: Transform
-      pos: -1.5,-4.5
-      parent: 1
-  - uid: 153
-    components:
-    - type: Transform
-      pos: 1.5,-6.5
       parent: 1
   - uid: 159
     components:
@@ -3960,42 +3920,10 @@ entities:
       rot: 1.5707963267948966 rad
       pos: 9.5,-4.5
       parent: 1
-  - uid: 162
-    components:
-    - type: Transform
-      pos: 7.5,-4.5
-      parent: 1
-  - uid: 183
-    components:
-    - type: Transform
-      pos: 1.5,-4.5
-      parent: 1
-  - uid: 186
-    components:
-    - type: Transform
-      rot: -1.5707963267948966 rad
-      pos: 6.5,-4.5
-      parent: 1
-  - uid: 271
-    components:
-    - type: Transform
-      rot: -1.5707963267948966 rad
-      pos: 2.5,-8.5
-      parent: 1
-  - uid: 291
-    components:
-    - type: Transform
-      pos: 1.5,-7.5
-      parent: 1
   - uid: 295
     components:
     - type: Transform
       pos: 1.5,0.5
-      parent: 1
-  - uid: 302
-    components:
-    - type: Transform
-      pos: 1.5,-5.5
       parent: 1
   - uid: 344
     components:
@@ -4019,12 +3947,6 @@ entities:
     - type: Transform
       rot: 1.5707963267948966 rad
       pos: -2.5,-7.5
-      parent: 1
-  - uid: 424
-    components:
-    - type: Transform
-      rot: 1.5707963267948966 rad
-      pos: 1.5,-10.5
       parent: 1
 - proto: WallShuttleDiagonal
   entities:
@@ -4084,6 +4006,118 @@ entities:
     - type: Transform
       rot: -1.5707963267948966 rad
       pos: 8.5,0.5
+      parent: 1
+- proto: WallShuttleInterior
+  entities:
+  - uid: 13
+    components:
+    - type: Transform
+      pos: 5.5,-9.5
+      parent: 1
+  - uid: 30
+    components:
+    - type: Transform
+      pos: 8.5,-4.5
+      parent: 1
+  - uid: 31
+    components:
+    - type: Transform
+      pos: 1.5,-9.5
+      parent: 1
+  - uid: 37
+    components:
+    - type: Transform
+      pos: 1.5,-8.5
+      parent: 1
+  - uid: 41
+    components:
+    - type: Transform
+      pos: -0.5,-4.5
+      parent: 1
+  - uid: 48
+    components:
+    - type: Transform
+      pos: 2.5,-0.5
+      parent: 1
+  - uid: 49
+    components:
+    - type: Transform
+      pos: 4.5,-0.5
+      parent: 1
+  - uid: 68
+    components:
+    - type: Transform
+      pos: 4.5,-8.5
+      parent: 1
+  - uid: 92
+    components:
+    - type: Transform
+      pos: 5.5,-4.5
+      parent: 1
+  - uid: 104
+    components:
+    - type: Transform
+      pos: 5.5,-8.5
+      parent: 1
+  - uid: 118
+    components:
+    - type: Transform
+      pos: 7.5,-1.5
+      parent: 1
+  - uid: 131
+    components:
+    - type: Transform
+      pos: -0.5,-1.5
+      parent: 1
+  - uid: 147
+    components:
+    - type: Transform
+      pos: 5.5,-10.5
+      parent: 1
+  - uid: 152
+    components:
+    - type: Transform
+      pos: -1.5,-4.5
+      parent: 1
+  - uid: 153
+    components:
+    - type: Transform
+      pos: 1.5,-6.5
+      parent: 1
+  - uid: 162
+    components:
+    - type: Transform
+      pos: 7.5,-4.5
+      parent: 1
+  - uid: 183
+    components:
+    - type: Transform
+      pos: 1.5,-4.5
+      parent: 1
+  - uid: 186
+    components:
+    - type: Transform
+      pos: 6.5,-4.5
+      parent: 1
+  - uid: 271
+    components:
+    - type: Transform
+      pos: 2.5,-8.5
+      parent: 1
+  - uid: 291
+    components:
+    - type: Transform
+      pos: 1.5,-7.5
+      parent: 1
+  - uid: 302
+    components:
+    - type: Transform
+      pos: 1.5,-5.5
+      parent: 1
+  - uid: 424
+    components:
+    - type: Transform
+      pos: 1.5,-10.5
       parent: 1
 - proto: WarningN2
   entities:
