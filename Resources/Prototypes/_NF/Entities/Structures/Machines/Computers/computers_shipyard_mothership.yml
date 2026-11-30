@@ -151,7 +151,6 @@
   - type: ShipyardListing
     shuttles:
     - Pick
-    - Adder
     - Prospector
     - Chisel
     - Surveyor
